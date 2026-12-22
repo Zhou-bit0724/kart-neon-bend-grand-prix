@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: radial-gradient(120% 120% at 50% 0%, #2b1055 0%, #12082e 55%, #07031a 100%);
+  font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+}
+
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  border: 3px solid rgba(255, 211, 42, 0.65);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 44px rgba(255, 107, 157, 0.35);
+  background: #12082e;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+#hint {
+  margin: 0;
+  color: #cfd8ff;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
